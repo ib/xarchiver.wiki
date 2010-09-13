@@ -1,5 +1,3 @@
-p{font-size:200%;font-weight:bold}. Xarchiver - a GTK+2 only lightweight archive manager
-
 p{font-size:125%;font-weight:bold}. "Download(Download Xarchiver)":http://github.com/ib/xarchiver/downloads
 
 !http://upload.wikimedia.org/wikipedia/commons/b/bd/Xarchiver.png!
