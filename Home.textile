@@ -1,3 +1,1 @@
-p{font-size:110%;font-weight:bold}. "Download(Download Xarchiver)":http://github.com/ib/xarchiver/downloads
-
 !http://upload.wikimedia.org/wikipedia/commons/b/bd/Xarchiver.png!
